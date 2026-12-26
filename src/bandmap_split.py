@@ -46,7 +46,7 @@ NAMED = [
     # Seat and heartland differ from where most of the people lived.
     (r"Kingdom of Axum", AF),
     (r"Zengid|Yarubid", ME),
-    (r"Greco-Bactrian", PE),
+    (r"Greco-Bactrian|Ghaznavid|Ghurid", PE),
     (r"Mrauk U", SE),
     (r"Hunnic Empire", OE),
     (r"English Colonial|British|United Kingdom\b|Great Britain|Kingdom of England", BR),

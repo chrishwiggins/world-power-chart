@@ -131,7 +131,7 @@ Check `population.nc` against the checksum in `raw/MANIFEST.tsv`.
 ## Rebuilding
 
 Needs Python 3.11 with numpy, pillow, h5py and openpyxl. Each rebuild
-takes about two minutes.
+takes a few minutes.
 
     python3.11 -I src/rebuild.py "$PWD" raw/hyde/population.nc \
       raw/naturalearth/countries.geojson raw/seshat/cliopatria.geojson \

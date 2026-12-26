@@ -28,6 +28,9 @@ page (inline SVG, data and script; no server, no dependencies).
 
 - `world-power*.html` and `.png`: the built charts and screenshots.
 
+- `preview.png`: what a shared link shows (1200 x 627). It is served
+  beside the page, so a deploy needs both files.
+
 ## Pipeline
 
     raw/ --rebuild.py--> dat/rebuilt*_split.csv --render_split.py-->

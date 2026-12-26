@@ -329,6 +329,9 @@ function redraw() {
   document.getElementById("scale").textContent = span
     ? `Showing ${yearName(Math.round(span[0]))} to ${yearName(Math.round(span[1]))} on an even time scale`
     : "A line every 100 years: the time scale stretches toward the present";
+  document.getElementById("phonesub").textContent =
+    document.getElementById("sub").textContent.replace("*", ". ") +
+    document.getElementById("scale").textContent + ".";
   document.querySelectorAll("#eras button").forEach(b => {
     const s = b.dataset.t ? b.dataset.t.split(",").map(Number) : null;
     b.classList.toggle("on", s ? !!span && s[0] === span[0] && s[1] === span[1] : !span);

@@ -148,7 +148,8 @@ review found states split between bands.
 
 - Where the seat and heartland were elsewhere, the state is placed by
   name: Axum in Africa, the Zengids and Yarubids in the Middle East,
-  Greco-Bactria in Persia, Mrauk U in Southeast Asia, the Hunnic
+  Greco-Bactria, the Ghaznavids and the Ghurids in Persia, Mrauk U in
+  Southeast Asia, the Hunnic
   Empire in other Europe. The 16-band map also names the Yuezhi,
   Uyghurs, Kara-Khanids and early Seljuks as Central Asia, as the
   28-band map does.
@@ -168,11 +169,15 @@ Largest effects on the 28 bands, in points:
 - Kush now keeps Egypt's 25th dynasty: Africa rises 9.17 in 700 BC
   (2.00 to 11.17) and Egypt falls 9.39.
 
-- The Ghaznavids are now India throughout, since most of their people
-  lived there: in 1000 India rises 3.98. Persia falls 5.09 (8.91 to
-  3.82), the rest being the Hamdanids, now all Middle East. The
-  Ghaznavids' first seat, Ghazni, is in the Persia band, so this one
-  is arguable.
+- The Ghaznavids and Ghurids are now Persia throughout. Most of their
+  people lived in India, but the Ghaznavids ruled from Ghazni until
+  1163 and only then from Lahore, and the Ghurids came from Ghor; both
+  places are in today's Afghanistan, which is in the Persia band, and
+  both courts were Persian in culture. India falls 4.53 in 1025 (23.43
+  to 18.90) and Persia rises 4.16 in 1200 (0.78 to 4.94). The Delhi
+  Sultanate, from 1206, is India. This one is arguable. Capitals
+  and dates: https://en.wikipedia.org/wiki/Ghaznavids and
+  https://en.wikipedia.org/wiki/Ghurid_dynasty
 
 - Greco-Bactria: India falls 5.03 in 150 BC (25.10 to 20.06).
 

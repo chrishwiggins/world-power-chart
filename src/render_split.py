@@ -27,6 +27,36 @@ from render import S, X0, X1, Y0, Y1
 
 EUROPE = (bm.PT, bm.OE)          # contiguous run of bands
 REPO = "https://github.com/chrishwiggins/world-power-chart"
+SITE = "https://world-power-split.pages.dev/"
+ABOUT = ("Who ran the world, 3000 BC to 2024, rebuilt from public data. "
+         "Weigh economy, land, cities or people yourself and watch history "
+         "change.")
+# phone layout, and what a shared link shows (preview.png, 1200 x 627)
+HEAD = f'''<meta name="viewport" content="width=device-width">
+<meta name="description" content="{ABOUT}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{SITE}">
+<meta property="og:title" content="5,000 years of world power">
+<meta property="og:description" content="{ABOUT}">
+<meta property="og:image" content="{SITE}preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+'''
+# On a phone the chart keeps a readable size and swipes sideways, under a
+# title of its own (the chart's title is as wide as the chart).
+PHONE = (
+    "<style>#phone{display:none}@media(max-width:700px){"
+    "body{padding-left:46px}#mini{width:44px}"
+    "#w{position:static;font-size:13px;gap:8px;padding:8px}"
+    "#eras{flex-wrap:wrap}#eras strong{width:100%}"
+    "#w button{min-height:36px}#w label{width:100%}"
+    "#w label input{flex:1;min-width:0;height:28px}"
+    "#c{overflow-x:auto;overflow-y:hidden}"
+    "#c>svg{width:820px;margin-top:-66px}"
+    "#phone{display:block;padding:8px;font:13px Arial,sans-serif;"
+    "color:#444}#phone h1{font-size:22px;margin:0 0 4px;color:#161616}"
+    "}</style>")
 # Chrome origin trial token for WebMCP on the hosted address; when empty,
 # Chrome offers the page's tools only with its WebMCP flag on
 TRIAL_TOKEN = ""
@@ -290,7 +320,8 @@ def main(root):
              "(Soviet republics before 1987 to 1995; Vietnam before 1985; "
              "Poland before 1990; Taiwan; North Korea), "
              "GDP is estimated from Maddison."),
-            ("(replica)", "(rebuilt, finer bands)"),
+            (" (replica)</title>", ": an interactive chart</title>" + HEAD),
+            ("<!DOCTYPE html>", "<!DOCTYPE html><html lang='en'>"),
             (">Width = each power", ' id="sub">Width = each power'),
             (">*Before 1800:", ' id="foot">*Before 1800:'),
             (">A line every 100 years:", ' id="scale">A line every 100 years:'),
@@ -326,8 +357,11 @@ def main(root):
         "z-index:3;background:#f8f8f4;border-right:1px solid #ccc;"
         "cursor:ns-resize;touch-action:none}"
         "#eras{display:flex;gap:4px;align-items:center}"
-        "#eras button.on{background:#222;color:#fff}</style>"
+        "#eras button.on{background:#222;color:#fff}</style>" + PHONE +
         '<svg id="mini" preserveAspectRatio="none"></svg>'
+        '<div id="phone"><h1>5,000 years of world power</h1>'
+        '<div id="phonesub"></div>Swipe sideways for the rest of the '
+        "chart.</div>"
         '<div id="w"><div id="eras"><strong>Years</strong>'
         + "".join(
             f'<button data-t="{t}">{name}</button>' if t else
@@ -356,7 +390,8 @@ def main(root):
     assert script.count("__DATA__") == 1
     script = script.replace("__DATA__", json.dumps(data))
     assert page.count("<svg ") == 1
-    page = page.replace("<svg ", controls + "<svg ") \
+    page = page.replace(
+        "<svg ", controls + '<div id="c"><svg ') + "</div>" \
         + "<script>" + script + "</script>"
     with open(out, "w") as f:
         f.write(page)

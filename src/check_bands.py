@@ -32,6 +32,8 @@ STATES = {
     "Khanate of Khiva": ("Central Asia and Mongols", "Central Asia"),
     "Khanate of Kokand": ("Central Asia and Mongols", "Central Asia"),
     "Kazakh Khanate": ("Central Asia and Mongols", "Central Asia"),
+    "Ghaznavid Empire": ("Persia", "Persia"),
+    "Ghurid Dynasty": ("Persia", "Persia"),
     "Scythia": ("Russia and steppe", "Russia and steppe"),
     "Indo-Scythians": ("India", "India"),
     "Songhai Empire": ("Africa", "Africa"),
