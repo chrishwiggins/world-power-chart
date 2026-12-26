@@ -417,7 +417,15 @@ function drawLabels() {
   const placed = [];
   const box = (x, y, size, s) => [x - 0.27 * s.length * size, y - size / 2,
                                   x + 0.27 * s.length * size, y + size / 2];
-  const clash = b => placed.some(p => b[0] < p[2] && p[0] < b[2] && b[1] < p[3] && p[1] < b[3]);
+  const hits = (b, p) => b[0] < p[2] && p[0] < b[2] && b[1] < p[3] && p[1] < b[3];
+  const clash = b => placed.some(p => hits(b, p));
+  // the bar at Alexander's death, and its text when there is room for it
+  const bar = [];
+  if (shown(D.bar.yr)) {
+    const y = yv(D.bar.yr), [a, b] = room(D.bar.band, D.bar.band, y);
+    if (b - a > 0) bar.push([a, y - 1.5, b, y + 1.5]);
+    if (b - a > 110) bar.push(box((a + b) / 2, y - 12.5, 10.5, D.bar.s));
+  }
   for (const t of [...D.titles].sort((p, q) => q.size - p.size)) {
     if (!shown(t.yr)) continue;
     const y0 = yv(t.yr);
@@ -444,9 +452,11 @@ function drawLabels() {
       for (let j = t.lo; j <= t.hi; j++) v += row[j];
       sub = (100 * v).toFixed(0) + "% share" + t.sub.rest;
       suby = y0 + dy + t.sub.dy;
-      boxes.push(box(mid, suby, t.sub.size, sub));
+      const under = box(mid, suby, t.sub.size, sub);
+      if (bar.some(p => hits(under, p))) sub = "";   // the name stays, the share goes
+      else boxes.push(under);
     }
-    if (boxes.some(clash)) continue;
+    if (boxes.some(clash) || bar.some(p => hits(boxes[0], p))) continue;
     placed.push(...boxes);
     h += txt(mid, y0 + dy + fit * 0.35, fit, t.s, fill, "middle", true);
     if (sub) h += txt(mid, suby + t.sub.size * 0.35, t.sub.size, sub, fill, "middle", false);
@@ -540,7 +550,8 @@ function redraw() {
     "*Before 1800: " + (pct.length > 1 ? "weighted average of shares of world " : "share of world ") +
     list(pct) + ". 1800 to 1850: a blend. Since 1850: share of world GDP (at market exchange rates since 1970).";
   document.getElementById("scale").textContent = span
-    ? `Showing ${yearName(Math.round(span[0]))} to ${yearName(Math.round(span[1]))} on an even time scale`
+    ? `Showing ${yearName(Math.round(span[0]))} to ${yearName(Math.round(span[1]))} on an even time scale` +
+      (span[0] < 1800 && span[1] - span[0] < 300 ? ". Before 1800 the data has one point every 25 years" : "")
     : "A line every 100 years: the time scale stretches toward the present";
   document.getElementById("phonesub").textContent =
     document.getElementById("sub").textContent.replace("*", ". ") +
