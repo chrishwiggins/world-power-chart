@@ -59,7 +59,11 @@ PHONE = (
     "}</style>")
 # Chrome origin trial token for WebMCP on the hosted address; when empty,
 # Chrome offers the page's tools only with its WebMCP flag on
-TRIAL_TOKEN = ""
+TRIAL_TOKEN = (
+    "AhuKpwHGAIO49VUqqPXYU/xqVzZaODPIBgS5XqicFlK/nONAQLfqG1XJRh3I"
+    "chH7JCYUllnZj7KsB9GmfcI3Zw0AAABbeyJvcmlnaW4iOiJodHRwczovL3dv"
+    "cmxkLXBvd2VyLXNwbGl0LnBhZ2VzLmRldjo0NDMiLCJmZWF0dXJlIjoiV2Vi"
+    "TUNQIiwiZXhwaXJ5IjoxODExMjAzMjAwfQ==")
 
 # old band -> new band, when the label text is not listed below
 DEFAULT = {
