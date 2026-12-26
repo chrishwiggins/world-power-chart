@@ -1,0 +1,11 @@
+file	bytes	sha256	fetched	url
+maddison/mpd2023_web.xlsx	4903804	ecc5916ca12789b983fc4be437f8a354bbf4291323605324ac3e0aea4c57cbb6	2026-12-13	https://dataverse.nl/api/access/datafile/421302
+seshat/cliopatria.geojson.zip	47151553	20d8e38baf8ea958d149883bc9b8e10f72c703bfdc79cb655b4fe16534c2f003	2026-12-13	https://raw.githubusercontent.com/Seshat-Global-History-Databank/cliopatria/main/cliopatria.geojson.zip
+seshat/README.md	6669	1d7057948a3dcdeb359eb2e1482b71f9d9fd7650d0e55ab09dc9f90dc341b5e9	2026-12-13	https://raw.githubusercontent.com/Seshat-Global-History-Databank/cliopatria/main/README.md
+reba/chandlerV2.csv	1416656	5b8df64e46988b216988eef18b46ebc2cba57ecc1adc8a5c2e1e6d5b78068031	2026-12-13	https://ndownloader.figshare.com/files/5407640
+reba/modelskiAncientV2.csv	16764	71beafaacbdeb8d8fc156951521e9a14e20d6704b0d77be5528511c52fad3e1d	2026-12-13	https://ndownloader.figshare.com/files/5356132
+reba/modelskiModernV2.csv	15054	927ee6a9122be6aded1a2f71ff5bb6f36312aae6a778574af47f4e8c65265726	2026-12-13	https://ndownloader.figshare.com/files/5407637
+worldbank/gdp.json	3083588	9e222ed2e42d9dc23d8703e3b09dd603d59ba9765ffc24655c6c723b4887701c	2026-12-13	https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD?date=1970:2024&format=json&per_page=20000
+hyde/owid-population.csv	1594193	31c97de9a52df0792e34c4bb5ee80bf266cfa12bc0587c829715e0829a97a536	2026-12-13	https://ourworldindata.org/grapher/population.csv?v=1&csvType=full&useColumnShortNames=true
+hyde/population.nc	660075324	94b84854a879ae09caa935cdc72b1d366aa84c20b6f48104468cb76a3850d2d3	2026-12-13	https://zenodo.org/api/records/23208896/files/population.nc/content
+naturalearth/countries.geojson	3083490	3e458fc036ad0a66411f2c1e6cac49c5d7bfb81cb1123bc513b22511a2b7fdeb	2026-12-13	https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson

@@ -1,0 +1,15 @@
+# Inputs too large for GitHub; see README.md, "Getting the inputs"
+raw/hyde/population.nc
+raw/seshat/cliopatria.geojson
+
+# The original infographic is its author's work; fetch it from the post
+dat/original.jpg
+
+# A near-copy of it and the widths measured off it
+dat/bands.csv
+world-power.html
+world-power.png
+
+__pycache__/
+*.pyc
+.DS_Store
