@@ -48,7 +48,8 @@ posted image. Changes made after seeing results are listed at the end.
 - World Bank current-dollar GDP has no Soviet Union series.
 
 - A jump is expected at 1970, where the measure changes from purchasing
-  power to market exchange rates.
+  power to market exchange rates. Since 2026-12-26 the 28-band page
+  marks it with a dashed line.
 
 ## Changes after first results
 

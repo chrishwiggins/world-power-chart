@@ -136,6 +136,7 @@ WIKI = {
         "Proclamation of the People's Republic of China",
     "China opens up": "Reform and opening up",
     "USSR collapses": "Dissolution of the Soviet Union",
+    "GDP now at market rates": "Purchasing power parity",
     # colour key
     "N & C America": "North America",
     "Portugal": "Portuguese Empire",

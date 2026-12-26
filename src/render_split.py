@@ -112,6 +112,8 @@ DROP_EVENTS = {"ChatGPT", "Atomic bomb"}
 ADD_EVENTS = [
     (1289, 1276, "c. 1450", "Gutenberg's printing press"),
     (1468, 1468, "1648", "Peace of Westphalia"),
+    # the measure changes here; interactive.js draws a line across the chart
+    (2088, 2088, "1970", "GDP now at market rates"),
 ]
 # "Classical Greece" would print over Socrates
 DROP_PILLS = {"Aztec & Inca", "Classical Greece"}

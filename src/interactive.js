@@ -199,6 +199,11 @@ function drawEvents() {
 
 function drawLabels() {
   let h = drawGrid() + drawEvents();
+  if (shown(1970)) {   // GDP changes from purchasing power to market rates
+    const y = (yv(1970) * S).toFixed(1);
+    h += `<line x1="${D.X0}" y1="${y}" x2="${D.X1}" y2="${y}" stroke="#1d1d1b" ` +
+      'stroke-width="3" stroke-dasharray="12 8"/>';
+  }
   // Larger titles are placed first; a label that would print over one
   // already placed is left out.
   const placed = [];
