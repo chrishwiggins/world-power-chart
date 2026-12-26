@@ -319,8 +319,8 @@ function redraw() {
   const list = a => a.length > 1 ? a.slice(0, -1).join(", ") + " and " + a[a.length - 1] : a[0];
   document.getElementById("sub").textContent =
     "Width = each power's share of the world's " +
-    list(on(["economy", "land", "cities", "people"])) + "*";
-  const pct = ["GDP", "territory", "city population", "population"]
+    list(on(["economy", "state-held land", "cities", "people"])) + "*";
+  const pct = ["GDP", "land under any state", "city population", "population"]
     .map((n, i) => eff[i] > 0 ? `${n} (${Math.round(100 * eff[i] / sum)}%)` : null)
     .filter(Boolean);
   document.getElementById("foot").textContent =
@@ -497,7 +497,7 @@ redraw();
       "From 1850 on the chart is GDP alone and does not change.",
     readOnly: false,
     input: { type: "object", properties: Object.fromEntries(
-      [["economy", "GDP"], ["land", "territory"], ["cities", "city population"], ["people", "total population"]]
+      [["economy", "GDP"], ["land", "land under any state"], ["cities", "city population"], ["people", "total population"]]
         .map(([k, what]) => [k, { type: "number", minimum: 0, maximum: 100, description: `Weight of ${what}, 0 to 100` }])) },
     output: viewSchema,
     run(input) {

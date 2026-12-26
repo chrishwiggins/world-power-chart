@@ -129,8 +129,11 @@ def main(root):
     with open(out) as f:
         page = f.read()
     for a, b in (
-            ("Ancient figures are rough estimates.",
-             "Also Natural Earth (country outlines)."),
+            ("World Bank. Ancient figures are rough estimates.",
+             "World Bank, Natural Earth. Ancient figures are rough estimates."),
+            ("economy, land and cities*", "economy, state-held land and cities*"),
+            ("territory and city population.",
+             "land under any state and city population."),
             ("Replica digitized from @GLBinvestor&#x27;s chart posted on X, "
              "2026-12-08.",
              "Independent rebuild after @GLBinvestor, not the author&#x27;s "
