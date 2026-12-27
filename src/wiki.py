@@ -139,6 +139,7 @@ WIKI = {
     "GDP now at market rates": "Purchasing power parity",
     # colour key
     "N & C America": "North America",
+    "Canada": "Canada",
     "Portugal": "Portuguese Empire",
     "Spain": "Spanish Empire",
     "German lands": "Holy Roman Empire",

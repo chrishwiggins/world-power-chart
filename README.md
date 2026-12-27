@@ -25,7 +25,7 @@ The main chart is at https://world-power-split.pages.dev/.
 Two charts, each a single self-contained HTML file. Open one in a
 browser; nothing needs to be installed or served.
 
-- `world-power-split.html`: the main chart. 28 bands, recomputed from
+- `world-power-split.html`: the main chart. 29 bands, recomputed from
   the sources the infographic cites, with controls (below).
 
 - `world-power-rebuilt.html`: the same recomputation in the original's

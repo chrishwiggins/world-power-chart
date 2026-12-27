@@ -48,7 +48,7 @@ posted image. Changes made after seeing results are listed at the end.
 - World Bank current-dollar GDP has no Soviet Union series.
 
 - A jump is expected at 1970, where the measure changes from purchasing
-  power to market exchange rates. Since 2026-12-26 the 28-band page
+  power to market exchange rates. Since 2026-12-26 the 29-band page
   marks it with a dashed line.
 
 ## Changes after first results
@@ -193,6 +193,27 @@ The page had two faults fixed the same day: it contained its data twice,
 and with every chosen measure missing in a year the sliders could fall
 back to People. The colors are now this project's own.
 
+## Canada apart from the United States (2026-12-26)
+
+A reader from Canada objected to being bundled with the United States,
+as the original chart does. In the finer bands Canada is now its own
+band, between the United States and Britain. The rule was set before
+the new shares were seen:
+
+- The border data has Canada as a state from 1932. Before that its land
+  is British and counts as Britain, like every other colony, so the
+  band is nearly empty from 1867 to 1931.
+
+- Land in Canada that the border data gives to no state is North and
+  Central America until Confederation in 1867, and Canada after. Until
+  now it was the United States from 1776.
+
+The United States in 1950 is 31.45 (33.31 with Canada) and in 2024 it
+is 26.44 (28.40). Canada is 1.86 and 1.96. From 1776 to 1866 about
+0.1 points at most pass from the United States to North and Central
+America. No other band changes. The 16-band page keeps the two together,
+so that it can be compared with the original's printed shares.
+
 ## Rerun
 
 Sources and checksums are in `raw/MANIFEST.tsv`. All inputs are in
@@ -205,7 +226,7 @@ Sources and checksums are in `raw/MANIFEST.tsv`. All inputs are in
 
 ## Finer bands (2026-12-13)
 
-world-power-split.html uses 28 bands in place of the chart's 16; the
+world-power-split.html uses 29 bands in place of the chart's 16; the
 assignment rules are in src/bandmap_split.py. Changes:
 
 - Western Europe becomes Portugal, Spain, France, Franks, German lands

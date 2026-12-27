@@ -11,7 +11,7 @@ import json
 import re
 import sys
 
-# polity: its band in the 28-band table, its band in the 16-band table
+# polity: its band in the 29-band table, its band in the 16-band table
 STATES = {
     "Roman Empire": ("Rome", "Rome and Byzantium"),
     "Macedonian Empire": ("Greece", "Greece"),
@@ -22,6 +22,7 @@ STATES = {
     "United Kingdoms of Sweden and Norway": ("Other Europe",
                                              "Western Europe"),
     "United States of America": ("United States", "United States"),
+    "Canada": ("Canada", "United States"),
     "Estado Novo": ("Portugal", "Western Europe"),
     "Beylik of Tunis": ("Africa", "Africa"),
     "Duchy of Athens": ("Other Europe", "Western Europe"),
@@ -47,7 +48,7 @@ PILLS = {
     "Tokugawa Japan": "Japan and Korea", "Latin America": "South America",
     "Empire of Japan": "Japan and Korea",
     "Middle East": "Mesopotamia, Arab caliphates and Middle East",
-    "Africa": "Africa", "India": "India",
+    "Africa": "Africa", "India": "India", "Canada": "Canada",
     "SE Asia & Australia": "Southeast Asia and Australia",
 }
 

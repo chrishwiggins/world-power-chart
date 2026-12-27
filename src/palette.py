@@ -9,6 +9,7 @@ SPLIT = {
     "South America": "#e08a3c",
     "North and Central America": "#f3cf8e",
     "United States": "#24656b",
+    "Canada": "#e2583e",
     "Britain": "#7b2d43",
     "Portugal": "#dcebc0",
     "Spain": "#a3c76d",

@@ -121,6 +121,8 @@ ADD_EVENTS = [
 ]
 # "Classical Greece" would print over Socrates
 DROP_PILLS = {"Aztec & Inca", "Classical Greece"}
+# year, width, text: pills the original does not have
+ADD_PILLS = [(1960, 52, "Canada")]
 # Several pills sit beside their thin band on the original, so a lookup
 # by position gives the neighbour; each band is named here instead.
 PILL_BAND = {
@@ -129,7 +131,7 @@ PILL_BAND = {
     "Mali Empire": bm.AF, "Tokugawa Japan": bm.JK,
     "Latin America": bm.SA, "Empire of Japan": bm.JK,
     "Middle East": bm.ME, "Africa": bm.AF, "India": bm.IN,
-    "SE Asia & Australia": bm.SE,
+    "SE Asia & Australia": bm.SE, "Canada": bm.CD,
 }
 
 COLORS = [palette.SPLIT[b] for b in bm.BANDS]
@@ -219,7 +221,8 @@ def main(root):
             year = rest.rsplit(", ", 1)[-1]
             year = -int(year[:-3]) if year.endswith(" BC") else \
                 int(year.replace("AD ", ""))
-            rest = rest.replace(" (all Europe)", "")
+            rest = rest.replace(" (all Europe)", "").replace(
+                " (incl. Canada)", "")
             assert year in rebuilt, year
             above[-1]["sub"] = {"dy": round(y - above[-1]["y"], 1),
                                 "size": size, "rest": rest, "year": year}
@@ -232,7 +235,8 @@ def main(root):
         title(-1, y_of(year) / S, size, s, band)
 
     pills = []
-    for x, y, _, w, s in render.PILLS:
+    for y, w, s in [(y, w, s) for _, y, _, w, s in render.PILLS] + [
+            (y_of(year) / S, w, s) for year, w, s in ADD_PILLS]:
         if s in DROP_PILLS:
             continue
         pills.append({"yr": year_at(y), "border": COLORS[PILL_BAND[s]],
@@ -299,7 +303,7 @@ def main(root):
                 f'rel="noopener">{svg_text}</a>')
 
     # key to the bands the original chart does not have
-    key = [(bm.NA, "N & C America"), (bm.PT, "Portugal"), (bm.ES, "Spain"),
+    key = [(bm.NA, "N & C America"), (bm.CD, "Canada"), (bm.PT, "Portugal"), (bm.ES, "Spain"),
            (bm.FR, "France"), (bm.FK, "Franks"), (bm.DE, "German lands"),
            (bm.NL, "Netherlands"),
            (bm.OE, "Other Europe"), (bm.BY, "Byzantium"), (bm.TU, "Turks"),

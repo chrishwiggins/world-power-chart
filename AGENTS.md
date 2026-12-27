@@ -40,7 +40,7 @@ page (inline SVG, data and script; no server, no dependencies).
 |---|---|---|
 | `src/rebuild.py ROOT nc ne clio [TAG]` | shares per band and year | `python3.11 -I` |
 | `src/bandmap.py` | polity to band, original 16 bands | imported |
-| `src/bandmap_split.py` | polity to band, 28 bands | imported (TAG `_split`) |
+| `src/bandmap_split.py` | polity to band, 29 bands | imported (TAG `_split`) |
 | `src/render_split.py ROOT` | builds the main page | `python3.11 -E -B` |
 | `src/interactive.js` | the page's script; `__DATA__` is replaced | inlined |
 | `src/wiki.py` | label text to Wikipedia article | imported |

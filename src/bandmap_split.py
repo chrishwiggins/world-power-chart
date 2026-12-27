@@ -2,13 +2,14 @@
 
 Splits: France, Franks, German lands, Spain, Portugal and other Europe;
 Rome from Byzantium; Turks (Seljuks, Ottomans) from the Arab caliphates;
-Han-ruled China from non-Han dynasties; South from North America.
+Han-ruled China from non-Han dynasties; South from North America;
+Canada from the United States.
 """
 import re
 
 BANDS = [
     "Africa", "South America", "North and Central America",
-    "United States", "Britain", "Portugal", "Spain", "France", "Franks",
+    "United States", "Canada", "Britain", "Portugal", "Spain", "France", "Franks",
     "German lands and Habsburgs", "Netherlands", "Other Europe", "Rome", "Byzantium",
     "Greece", "Egypt", "Mesopotamia, Arab caliphates and Middle East",
     "Turks (Seljuks, Ottomans, Turkey)", "Persia", "India",
@@ -16,8 +17,8 @@ BANDS = [
     "Non-Han dynasties and Tibet", "China (Han-ruled)", "Japan and Korea",
     "Southeast Asia and Australia",
 ]
-(AF, SA, NA, US, BR, PT, ES, FR, FK, DE, NL, OE, RO, BY, GR, EG, ME, TU, PE,
- IN, RS, UA, RU, CA, NH, CN, JK, SE) = range(28)
+(AF, SA, NA, US, CD, BR, PT, ES, FR, FK, DE, NL, OE, RO, BY, GR, EG, ME, TU, PE,
+ IN, RS, UA, RU, CA, NH, CN, JK, SE) = range(29)
 
 # First match wins.
 NAMED = [
@@ -82,8 +83,10 @@ def named(name):
 
 def place(iso, region, subregion, year):
     """Band of a modern country's territory when no polity decides it."""
-    if iso in ("USA", "CAN"):
+    if iso == "USA":
         return NA if year < 1776 else US
+    if iso == "CAN":            # Confederation; British land is BR
+        return NA if year < 1867 else CD
     if iso == "GBR":
         return BR
     if iso == "EGY":
