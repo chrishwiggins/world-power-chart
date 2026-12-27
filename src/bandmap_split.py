@@ -26,6 +26,8 @@ NAMED = [
     (r"^(Roman|Western Roman)\b|^Rome$", RO),
     (r"^Macedon|Seleucid|Ptolema|Greek City|Antigonid|Athenian|Spart", GR),
     (r"Duchy of Athens", OE),
+    # the border data's name for Assyria while it held Egypt
+    (r"Assyrian Egypt", ME),
     (r"Fatimid|Mamluk Sultanate|Ayyubid|Egypt|Ramess|Ptah", EG),
     (r"Seljuk|Sultanate of Rum|Ottoman|Turkey|Turkish|Beylik(?! of Tunis)|Germiyanids|"
      r"Danishmendids|Eshrefids|Ramadanid|Kastamonu|Ahi Republic|Qoyunlu", TU),

@@ -214,6 +214,17 @@ is 26.44 (28.40). Canada is 1.86 and 1.96. From 1776 to 1866 about
 America. No other band changes. The 16-band page keeps the two together,
 so that it can be compared with the original's printed shares.
 
+## Assyria while it held Egypt (2026-12-26)
+
+A reader asked why Assyria looked smaller than Sumer. Part of the answer
+was a mistake here: from 650 to 616 BC the border data calls the empire
+"Assyrian Egypt", and the name rule for Egypt matched it first. It is
+now in the Middle East band, in both band maps. That band rises from
+9.01 to 28.68 in 650 BC and from 5.20 to 28.45 in 625 BC, and Egypt
+falls by as much (19.67 and 23.25 to about zero). No other year or band
+changes. Every other state whose name matches the rules of two bands was
+looked at, and each is in the band intended.
+
 ## Rerun
 
 Sources and checksums are in `raw/MANIFEST.tsv`. All inputs are in
@@ -236,8 +247,11 @@ assignment rules are in src/bandmap_split.py. Changes:
   and East Franks as German lands.
 
 - Byzantium is its own band, apart from Rome. Other successor states
-  fall where they sat: Visigoths in Spain, Ostrogoths and Lombards in
-  other Europe, Vandals in Africa.
+  fall where they sat: the Visigothic Kingdom (from 426) in Spain,
+  Ostrogoths and Lombards in other Europe, the Vandal Kingdom (from
+  439) in Africa. Before those kingdoms the border data has the peoples
+  as separate entries, placed by where most of them lived: the Vandals
+  in Spain, the Visigoths in other Europe.
 
 - Seljuks, Rum, the Anatolian beyliks, Ottomans and Turkey are one
   Turkish band, apart from the Arab caliphates. It closes about 1300

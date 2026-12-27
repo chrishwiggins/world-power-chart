@@ -28,6 +28,8 @@ STATES = {
     "Duchy of Athens": ("Other Europe", "Western Europe"),
     "English Colonial Empire": ("Britain", "Britain"),
     "Kingdom of Axum": ("Africa", "Africa"),
+    "Assyrian Egypt": ("Mesopotamia, Arab caliphates and Middle East",
+                       "Mesopotamia and Middle East"),
     "Zengid Dynasty": ("Mesopotamia, Arab caliphates and Middle East",
                        "Mesopotamia and Middle East"),
     "Khanate of Khiva": ("Central Asia and Mongols", "Central Asia"),
